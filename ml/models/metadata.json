@@ -1,0 +1,489 @@
+{
+  "generated_at_utc": "2026-12-22T09:07:00.312277+00:00",
+  "training_cities": [
+    "Delhi",
+    "Mumbai",
+    "Bengaluru",
+    "Chennai",
+    "Kolkata",
+    "Hyderabad",
+    "Pune",
+    "Ahmedabad"
+  ],
+  "rain_threshold_mm": 1.0,
+  "base_feature_columns": [
+    "temperature_2m",
+    "apparent_temperature",
+    "relative_humidity_2m",
+    "surface_pressure",
+    "wind_speed_10m",
+    "precipitation",
+    "temp_lag_1h",
+    "temp_lag_3h",
+    "temp_lag_6h",
+    "temp_lag_12h",
+    "temp_lag_24h",
+    "temp_lag_48h",
+    "temp_lag_72h",
+    "humidity_lag_1h",
+    "humidity_lag_3h",
+    "humidity_lag_6h",
+    "humidity_lag_24h",
+    "pressure_lag_3h",
+    "pressure_lag_6h",
+    "pressure_lag_24h",
+    "wind_lag_3h",
+    "wind_lag_24h",
+    "precip_lag_1h",
+    "precip_lag_3h",
+    "precip_lag_6h",
+    "precip_lag_24h",
+    "temp_roll_mean_6h",
+    "temp_roll_std_6h",
+    "temp_roll_mean_24h",
+    "temp_roll_min_24h",
+    "temp_roll_max_24h",
+    "temp_roll_std_24h",
+    "humidity_roll_mean_24h",
+    "precip_roll_sum_6h",
+    "precip_roll_sum_24h",
+    "precip_roll_sum_72h",
+    "pressure_change_3h",
+    "pressure_change_6h",
+    "pressure_change_24h",
+    "temp_change_1h",
+    "temp_change_3h",
+    "temp_change_24h",
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos",
+    "latitude",
+    "longitude",
+    "elevation_m"
+  ],
+  "hourly_horizon_columns": [
+    "temperature_2m",
+    "apparent_temperature",
+    "relative_humidity_2m",
+    "surface_pressure",
+    "wind_speed_10m",
+    "precipitation",
+    "temp_lag_1h",
+    "temp_lag_3h",
+    "temp_lag_6h",
+    "temp_lag_12h",
+    "temp_lag_24h",
+    "temp_lag_48h",
+    "temp_lag_72h",
+    "humidity_lag_1h",
+    "humidity_lag_3h",
+    "humidity_lag_6h",
+    "humidity_lag_24h",
+    "pressure_lag_3h",
+    "pressure_lag_6h",
+    "pressure_lag_24h",
+    "wind_lag_3h",
+    "wind_lag_24h",
+    "precip_lag_1h",
+    "precip_lag_3h",
+    "precip_lag_6h",
+    "precip_lag_24h",
+    "temp_roll_mean_6h",
+    "temp_roll_std_6h",
+    "temp_roll_mean_24h",
+    "temp_roll_min_24h",
+    "temp_roll_max_24h",
+    "temp_roll_std_24h",
+    "humidity_roll_mean_24h",
+    "precip_roll_sum_6h",
+    "precip_roll_sum_24h",
+    "precip_roll_sum_72h",
+    "pressure_change_3h",
+    "pressure_change_6h",
+    "pressure_change_24h",
+    "temp_change_1h",
+    "temp_change_3h",
+    "temp_change_24h",
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos",
+    "latitude",
+    "longitude",
+    "elevation_m",
+    "horizon_h",
+    "target_hour_sin",
+    "target_hour_cos"
+  ],
+  "models": {
+    "hourly_temp": {
+      "path": "hourly_temp_model.joblib",
+      "selected_model": "xgboost",
+      "metrics": {
+        "persistence_baseline": {
+          "val": {
+            "mae": 4.2094,
+            "rmse": 5.3954
+          },
+          "test": {
+            "mae": 2.9405,
+            "rmse": 3.8835
+          }
+        },
+        "linear_regression": {
+          "val": {
+            "mae": 1.568,
+            "rmse": 1.9697
+          },
+          "test": {
+            "mae": 1.433,
+            "rmse": 1.8033
+          }
+        },
+        "random_forest": {
+          "val": {
+            "mae": 0.9678,
+            "rmse": 1.3114
+          },
+          "test": {
+            "mae": 0.9506,
+            "rmse": 1.3013
+          }
+        },
+        "xgboost": {
+          "val": {
+            "mae": 0.9077,
+            "rmse": 1.2326
+          },
+          "test": {
+            "mae": 0.9423,
+            "rmse": 1.2782
+          }
+        }
+      }
+    },
+    "tomorrow_tmax": {
+      "path": "tomorrow_tmax_model.joblib",
+      "selected_model": "xgboost",
+      "metrics": {
+        "persistence_24h_baseline": {
+          "val": {
+            "mae": 0.9007,
+            "rmse": 1.2859
+          },
+          "test": {
+            "mae": 0.94,
+            "rmse": 1.3411
+          }
+        },
+        "linear_regression": {
+          "val": {
+            "mae": 0.8291,
+            "rmse": 1.157
+          },
+          "test": {
+            "mae": 0.8464,
+            "rmse": 1.1834
+          }
+        },
+        "random_forest": {
+          "val": {
+            "mae": 0.8121,
+            "rmse": 1.1509
+          },
+          "test": {
+            "mae": 0.8236,
+            "rmse": 1.149
+          }
+        },
+        "xgboost": {
+          "val": {
+            "mae": 0.7791,
+            "rmse": 1.1027
+          },
+          "test": {
+            "mae": 0.8098,
+            "rmse": 1.114
+          }
+        }
+      }
+    },
+    "tomorrow_tmin": {
+      "path": "tomorrow_tmin_model.joblib",
+      "selected_model": "xgboost",
+      "metrics": {
+        "persistence_24h_baseline": {
+          "val": {
+            "mae": 0.828,
+            "rmse": 1.1128
+          },
+          "test": {
+            "mae": 0.7423,
+            "rmse": 1.0818
+          }
+        },
+        "linear_regression": {
+          "val": {
+            "mae": 0.7174,
+            "rmse": 0.9413
+          },
+          "test": {
+            "mae": 0.6987,
+            "rmse": 0.9555
+          }
+        },
+        "random_forest": {
+          "val": {
+            "mae": 0.7553,
+            "rmse": 0.9873
+          },
+          "test": {
+            "mae": 0.7357,
+            "rmse": 0.9996
+          }
+        },
+        "xgboost": {
+          "val": {
+            "mae": 0.7194,
+            "rmse": 0.9397
+          },
+          "test": {
+            "mae": 0.7158,
+            "rmse": 0.973
+          }
+        }
+      }
+    },
+    "rainfall_classifier": {
+      "path": "rainfall_classifier.joblib",
+      "selected_model": "xgboost",
+      "threshold": 0.575,
+      "metrics": {
+        "majority_dry_baseline": {
+          "val": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "confusion_matrix": [
+              [
+                36281,
+                0
+              ],
+              [
+                5023,
+                0
+              ]
+            ]
+          },
+          "test": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "confusion_matrix": [
+              [
+                20557,
+                0
+              ],
+              [
+                20763,
+                0
+              ]
+            ]
+          }
+        },
+        "persistence_24h_baseline": {
+          "val": {
+            "precision": 0.6126,
+            "recall": 0.6124,
+            "f1": 0.6125,
+            "confusion_matrix": [
+              [
+                34336,
+                1945
+              ],
+              [
+                1947,
+                3076
+              ]
+            ]
+          },
+          "test": {
+            "precision": 0.7898,
+            "recall": 0.7871,
+            "f1": 0.7885,
+            "confusion_matrix": [
+              [
+                16207,
+                4350
+              ],
+              [
+                4420,
+                16343
+              ]
+            ]
+          }
+        },
+        "logistic_regression": {
+          "threshold": 0.475,
+          "val": {
+            "precision": 0.6216,
+            "recall": 0.6484,
+            "f1": 0.6347,
+            "confusion_matrix": [
+              [
+                34298,
+                1983
+              ],
+              [
+                1766,
+                3257
+              ]
+            ],
+            "roc_auc": 0.9002
+          },
+          "test": {
+            "precision": 0.7363,
+            "recall": 0.8729,
+            "f1": 0.7988,
+            "confusion_matrix": [
+              [
+                14067,
+                6490
+              ],
+              [
+                2638,
+                18125
+              ]
+            ],
+            "roc_auc": 0.879
+          }
+        },
+        "random_forest": {
+          "threshold": 0.45,
+          "val": {
+            "precision": 0.6233,
+            "recall": 0.691,
+            "f1": 0.6554,
+            "confusion_matrix": [
+              [
+                34183,
+                2098
+              ],
+              [
+                1552,
+                3471
+              ]
+            ],
+            "roc_auc": 0.928
+          },
+          "test": {
+            "precision": 0.75,
+            "recall": 0.9069,
+            "f1": 0.821,
+            "confusion_matrix": [
+              [
+                14279,
+                6278
+              ],
+              [
+                1934,
+                18829
+              ]
+            ],
+            "roc_auc": 0.8961
+          }
+        },
+        "xgboost": {
+          "threshold": 0.575,
+          "val": {
+            "precision": 0.6803,
+            "recall": 0.6397,
+            "f1": 0.6593,
+            "confusion_matrix": [
+              [
+                34771,
+                1510
+              ],
+              [
+                1810,
+                3213
+              ]
+            ],
+            "roc_auc": 0.929
+          },
+          "test": {
+            "precision": 0.7729,
+            "recall": 0.8506,
+            "f1": 0.8099,
+            "confusion_matrix": [
+              [
+                15367,
+                5190
+              ],
+              [
+                3103,
+                17660
+              ]
+            ],
+            "roc_auc": 0.8908
+          }
+        }
+      }
+    }
+  },
+  "per_city_test_metrics": {
+    "Ahmedabad": {
+      "tmax_mae": 0.732,
+      "tmax_rmse": 0.999,
+      "tmin_mae": 0.714,
+      "tmin_rmse": 1.048
+    },
+    "Bengaluru": {
+      "tmax_mae": 0.783,
+      "tmax_rmse": 1.005,
+      "tmin_mae": 0.478,
+      "tmin_rmse": 0.617
+    },
+    "Chennai": {
+      "tmax_mae": 0.837,
+      "tmax_rmse": 1.132,
+      "tmin_mae": 0.893,
+      "tmin_rmse": 1.123
+    },
+    "Delhi": {
+      "tmax_mae": 1.086,
+      "tmax_rmse": 1.522,
+      "tmin_mae": 0.968,
+      "tmin_rmse": 1.316
+    },
+    "Hyderabad": {
+      "tmax_mae": 0.81,
+      "tmax_rmse": 1.094,
+      "tmin_mae": 0.66,
+      "tmin_rmse": 0.879
+    },
+    "Kolkata": {
+      "tmax_mae": 0.843,
+      "tmax_rmse": 1.159,
+      "tmin_mae": 0.761,
+      "tmin_rmse": 0.977
+    },
+    "Mumbai": {
+      "tmax_mae": 0.645,
+      "tmax_rmse": 0.853,
+      "tmin_mae": 0.787,
+      "tmin_rmse": 0.991
+    },
+    "Pune": {
+      "tmax_mae": 0.743,
+      "tmax_rmse": 1.026,
+      "tmin_mae": 0.465,
+      "tmin_rmse": 0.628
+    }
+  },
+  "test_date_range": {
+    "start": "2026-05-13 19:00:00",
+    "end": "2026-12-14 23:00:00"
+  }
+}

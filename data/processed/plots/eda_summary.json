@@ -1,0 +1,19 @@
+{
+  "total_rows": 277440,
+  "rainy_day_pct_by_city": {
+    "Kolkata": 47.34,
+    "Chennai": 42.21,
+    "Bengaluru": 40.21,
+    "Mumbai": 37.65,
+    "Pune": 34.39,
+    "Hyderabad": 31.42,
+    "Delhi": 26.3,
+    "Ahmedabad": 22.15
+  },
+  "plots": [
+    "C:\\gitmani\\wheather forcaster\\data\\processed\\plots\\monthly_temperature_profile.png",
+    "C:\\gitmani\\wheather forcaster\\data\\processed\\plots\\diurnal_cycle.png",
+    "C:\\gitmani\\wheather forcaster\\data\\processed\\plots\\rainfall_class_balance.png",
+    "C:\\gitmani\\wheather forcaster\\data\\processed\\plots\\feature_correlation_heatmap.png"
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "total_rows": 277440,
+  "cities_processed": 8,
+  "output_csv": "C:\\gitmani\\wheather forcaster\\data\\processed\\cleaned_weather.csv",
+  "city_stats": [
+    {
+      "city": "Delhi",
+      "raw_rows": 34680,
+      "aligned_rows": 34680,
+      "final_rows": 34680,
+      "missing_before": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "missing_after": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "temp_min_c": 3.3,
+      "temp_mean_c": 25.12,
+      "temp_max_c": 46.1,
+      "total_precip_mm": 3588.7
+    },
+    {
+      "city": "Mumbai",
+      "raw_rows": 34680,
+      "aligned_rows": 34680,
+      "final_rows": 34680,
+      "missing_before": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "missing_after": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "temp_min_c": 14.7,
+      "temp_mean_c": 27.56,
+      "temp_max_c": 41.4,
+      "total_precip_mm": 9211.1
+    },
+    {
+      "city": "Bengaluru",
+      "raw_rows": 34680,
+      "aligned_rows": 34680,
+      "final_rows": 34680,
+      "missing_before": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "missing_after": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "temp_min_c": 11.9,
+      "temp_mean_c": 23.77,
+      "temp_max_c": 39.4,
+      "total_precip_mm": 3654.3
+    },
+    {
+      "city": "Chennai",
+      "raw_rows": 34680,
+      "aligned_rows": 34680,
+      "final_rows": 34680,
+      "missing_before": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "missing_after": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "temp_min_c": 18.2,
+      "temp_mean_c": 28.47,
+      "temp_max_c": 41.0,
+      "total_precip_mm": 5873.3
+    },
+    {
+      "city": "Kolkata",
+      "raw_rows": 34680,
+      "aligned_rows": 34680,
+      "final_rows": 34680,
+      "missing_before": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "missing_after": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "temp_min_c": 10.2,
+      "temp_mean_c": 26.53,
+      "temp_max_c": 43.9,
+      "total_precip_mm": 8101.2
+    },
+    {
+      "city": "Hyderabad",
+      "raw_rows": 34680,
+      "aligned_rows": 34680,
+      "final_rows": 34680,
+      "missing_before": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "missing_after": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "temp_min_c": 11.3,
+      "temp_mean_c": 26.57,
+      "temp_max_c": 41.6,
+      "total_precip_mm": 3530.4
+    },
+    {
+      "city": "Pune",
+      "raw_rows": 34680,
+      "aligned_rows": 34680,
+      "final_rows": 34680,
+      "missing_before": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "missing_after": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "temp_min_c": 12.4,
+      "temp_mean_c": 25.7,
+      "temp_max_c": 42.2,
+      "total_precip_mm": 4188.7
+    },
+    {
+      "city": "Ahmedabad",
+      "raw_rows": 34680,
+      "aligned_rows": 34680,
+      "final_rows": 34680,
+      "missing_before": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "missing_after": {
+        "temperature_2m": 0,
+        "apparent_temperature": 0,
+        "relative_humidity_2m": 0,
+        "surface_pressure": 0,
+        "wind_speed_10m": 0,
+        "precipitation": 0,
+        "weather_code": 0
+      },
+      "temp_min_c": 9.5,
+      "temp_mean_c": 28.24,
+      "temp_max_c": 46.4,
+      "total_precip_mm": 4064.3
+    }
+  ]
+}

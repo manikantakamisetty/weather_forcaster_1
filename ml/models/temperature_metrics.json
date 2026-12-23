@@ -1,0 +1,146 @@
+{
+  "split_sizes": {
+    "train_anchors": 193664,
+    "val_anchors": 41304,
+    "test_anchors": 41320,
+    "hourly_train_rows": 387336,
+    "hourly_test_rows": 82656
+  },
+  "hourly_feature_count": 52,
+  "base_feature_count": 49,
+  "hourly_24h_temperature": {
+    "selected_model": "xgboost",
+    "models": {
+      "persistence_baseline": {
+        "val": {
+          "mae": 4.2094,
+          "rmse": 5.3954
+        },
+        "test": {
+          "mae": 2.9405,
+          "rmse": 3.8835
+        }
+      },
+      "linear_regression": {
+        "val": {
+          "mae": 1.568,
+          "rmse": 1.9697
+        },
+        "test": {
+          "mae": 1.433,
+          "rmse": 1.8033
+        }
+      },
+      "random_forest": {
+        "val": {
+          "mae": 0.9678,
+          "rmse": 1.3114
+        },
+        "test": {
+          "mae": 0.9506,
+          "rmse": 1.3013
+        }
+      },
+      "xgboost": {
+        "val": {
+          "mae": 0.9077,
+          "rmse": 1.2326
+        },
+        "test": {
+          "mae": 0.9423,
+          "rmse": 1.2782
+        }
+      }
+    }
+  },
+  "tomorrow_tmax": {
+    "selected_model": "xgboost",
+    "models": {
+      "persistence_24h_baseline": {
+        "val": {
+          "mae": 0.9007,
+          "rmse": 1.2859
+        },
+        "test": {
+          "mae": 0.94,
+          "rmse": 1.3411
+        }
+      },
+      "linear_regression": {
+        "val": {
+          "mae": 0.8291,
+          "rmse": 1.157
+        },
+        "test": {
+          "mae": 0.8464,
+          "rmse": 1.1834
+        }
+      },
+      "random_forest": {
+        "val": {
+          "mae": 0.8121,
+          "rmse": 1.1509
+        },
+        "test": {
+          "mae": 0.8236,
+          "rmse": 1.149
+        }
+      },
+      "xgboost": {
+        "val": {
+          "mae": 0.7791,
+          "rmse": 1.1027
+        },
+        "test": {
+          "mae": 0.8098,
+          "rmse": 1.114
+        }
+      }
+    }
+  },
+  "tomorrow_tmin": {
+    "selected_model": "xgboost",
+    "models": {
+      "persistence_24h_baseline": {
+        "val": {
+          "mae": 0.828,
+          "rmse": 1.1128
+        },
+        "test": {
+          "mae": 0.7423,
+          "rmse": 1.0818
+        }
+      },
+      "linear_regression": {
+        "val": {
+          "mae": 0.7174,
+          "rmse": 0.9413
+        },
+        "test": {
+          "mae": 0.6987,
+          "rmse": 0.9555
+        }
+      },
+      "random_forest": {
+        "val": {
+          "mae": 0.7553,
+          "rmse": 0.9873
+        },
+        "test": {
+          "mae": 0.7357,
+          "rmse": 0.9996
+        }
+      },
+      "xgboost": {
+        "val": {
+          "mae": 0.7194,
+          "rmse": 0.9397
+        },
+        "test": {
+          "mae": 0.7158,
+          "rmse": 0.973
+        }
+      }
+    }
+  }
+}
